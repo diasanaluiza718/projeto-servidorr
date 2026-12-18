@@ -1,0 +1,48 @@
+
+[
+    {
+        "Codigo": "2001",
+        "Senha": "123456",
+        "Nome": "Ayrton Lucas",
+        "PARTIDAS": "9",
+        "ADVERSARIOS": 4,
+        "GOLS": 6,
+        "PARTICIPACOES": [
+            {
+                "Nome": "Campeonato",
+                "PARTIDAS": 7,
+                "GOLS": 6
+            }
+        ]
+    },
+    {
+        "Codigo": "2002",
+        "Senha": "321456",
+        "Nome": "Lucas Paqueta",
+        "PARTIDAS": "12",
+        "ADVERSARIOS": 5,
+        "GOLS": 8,
+        "PARTICIPACOES": [
+            {
+                "Nome": "Campeonato",
+                "PARTIDAS": 8,
+                "GOLS": 8
+            }
+        ]
+    },
+    {
+        "Codigo": "2003",
+        "Senha": "213456",
+        "Nome": "Vinicius Junior",
+        "PARTIDAS": "12",
+        "ADVERSARIOS": 5,
+        "GOLS": 9,
+        "PARTICIPACOES": [
+            {
+                "Nome": "Campeonato",
+                "PARTIDAS": 10,
+                "GOLS": 9
+            }
+        ]
+    }
+]

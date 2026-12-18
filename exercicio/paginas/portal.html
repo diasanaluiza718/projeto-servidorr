@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clube Esportivo</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">· Portal do Atleta· 2026/02</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>{{CLUBE ESPORTIVO}}- código {{CODIGO}}</p>
+    <section class="resumo">
+      <div class="indicador">
+        Partidas:
+        <strong>{{PARTIDAS}}</strong>
+      </div>
+      <div class="indicador">
+        Adversarios:
+        <strong>{{ADVERSARIOS}}</strong>
+      </div>
+     <div class="indicador">
+        Total de gols:
+        <strong>{{GOLS}}</strong>
+      </div>
+      <div class="indicador">
+        Total de participaçoes:
+        <strong>{{TOTAL}}</strong>
+      </div>
+    </section>
+    <h2>DESEMPENHO</h2>
+    <div class="tabela">
+      <table>
+        <thead>
+            <tr>
+                <th>participaçoes</th>
+                <th>1</th>
+                <th>2</th>
+                <th>Faltas</th>
+            </tr>
+        </thead>
+      <tbody>
+        {{PARTICIPACOES}}
+      </tbody>
+      </table>
+    </div>
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>
